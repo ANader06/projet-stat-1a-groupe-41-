@@ -1,4 +1,7 @@
 library(dplyr)
+library(readr)
 library(lubridate)
 library(stringr)
 library(tidyr)
+library(ggplot2)
+library(aws.s3)
